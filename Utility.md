@@ -39,9 +39,9 @@
   - Returns the 6 latest git commits to the bot.
 * bintoint {binary input}
   - Takes a binary input and returns it's integer equivalent.
-* inttobin
+* inttobin {integer input}
   - Takes an integer input and returns it's binary equivalent.
-* hextoint
+* hextoint {hexadecimal input}
   - Takes a hexadecimal input and returns it's integer equivalent.
-* inttohex
+* inttohex {integer input}
   - Takes an integer input and returns it's hexadecimal equivalent.
