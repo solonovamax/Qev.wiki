@@ -37,3 +37,11 @@
 ## Development Commands
 * changelog
   - Returns the 6 latest git commits to the bot.
+* bintoint {binary input}
+  - Takes a binary input and returns it's integer equivalent.
+* inttobin
+  - Takes an integer input and returns it's binary equivalent.
+* hextoint
+  - Takes a hexadecimal input and returns it's integer equivalent.
+* inttohex
+  - Takes an integer input and returns it's hexadecimal equivalent.
