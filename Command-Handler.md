@@ -7,7 +7,7 @@
 * Is my system doing a bunch of stupid things? Probably.
 * Should I rewrite it? Probably. I'm just too lazy to do it for a third time, and spend another ~~3 weeks~~ ~~4 weeks~~ ~~5 weeks~~ 6 weeks on it.
 
-Ignoring those points, it's actually ~~pretty simple to use~~ simple for me to use.
+Ignoring those points, it's actually ~~pretty simple to use~~ simple for *me* to use.
 
 All commands extend the AbstractCommand class. This class provides 1 method which must be overridden. This is the run method. This method is called every time the command is executed.
 
